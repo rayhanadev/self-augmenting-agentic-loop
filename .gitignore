@@ -19,3 +19,6 @@ tools/*
 # Environment files
 .env
 .env.*
+
+# Log files
+*.log
